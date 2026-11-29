@@ -1,0 +1,9 @@
+{
+  "manifest_version": 3,
+  "name": "ScrollShot",
+  "version": "1.0.0",
+  "description": "Select a page element and save a single long screenshot from it to the bottom of the page.",
+  "permissions": ["activeTab", "scripting", "downloads", "offscreen"],
+  "background": {"service_worker": "background.js"},
+  "action": {"default_title": "Select a box for a long screenshot"}
+}
