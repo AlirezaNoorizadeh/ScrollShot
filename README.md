@@ -123,6 +123,9 @@ If an inner scrollable box is under the pointer, that box takes priority. Move t
 * 💾 **Single PNG Download** — opens a save dialog for one long image named after the site and timestamp
 * ♻️ **State Restore** — restores the element's original scroll position and the page scroll after capture
 
+> [!NOTE]
+> Element captures start at the container's current scroll position and continue to the bottom. Scroll the container to the top first if you need the full content. The original scroll position is restored after capture.
+
 ---
 
 ## 🛠️ Technical Implementation
