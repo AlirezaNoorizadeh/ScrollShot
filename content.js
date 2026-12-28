@@ -17,7 +17,7 @@
     borderRadius: "8px", font: "14px/1.4 Arial,sans-serif",
     boxShadow: "0 3px 16px #0005", pointerEvents: "none", whiteSpace: "nowrap"
   });
-  tip.textContent = "Hover a scrollable box — or anywhere else for the full page · Esc to cancel";
+  tip.textContent = "Hover a scrollable box — or anywhere else for the full page · Esc or click the toolbar icon again to cancel";
   overlay.appendChild(tip);
   const outline = document.createElement("div");
   Object.assign(outline.style, {
