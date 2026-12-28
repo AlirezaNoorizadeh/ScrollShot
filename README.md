@@ -108,7 +108,7 @@ python scripts/package.py
 
 * 🟢 **Scrollable boxes** — hovering inside a scrollable container outlines it in green and labels it "Scrollable area — click to capture"
 * 🖥️ **Full page** — anywhere else on a page that can scroll, the whole viewport turns green and the tip reads "Full page — click to capture the whole page"
-* ⌨️ **Cancel Selection** — press `Esc` before clicking to close the selector
+* ⌨️ **Cancel Selection** — press `Esc` or click the toolbar icon again before capturing to close the selector
 
 ### Whole-page screenshots
 
@@ -186,7 +186,7 @@ The master logo is deliberately excluded from the release ZIP; only the generate
 ### 3. Save
 
 6. Choose where to save the PNG in the save dialog; the suggested name is `screenshot-<host>-<timestamp>.png`
-7. Press `Esc` at any time before clicking to cancel the selection
+7. Press `Esc` or click the ScrollShot icon again at any time before capturing to cancel the selection
 
 ---
 
