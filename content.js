@@ -1,6 +1,9 @@
 (() => {
-  if (window.__boxLongShotActive) return;
-  window.__boxLongShotActive = true;
+  // Clicking the toolbar icon again re-injects this file: close the open selector.
+  if (window.__boxLongShotCancel) {
+    window.__boxLongShotCancel();
+    return;
+  }
 
   const overlay = document.createElement("div");
   Object.assign(overlay.style, {
@@ -52,9 +55,11 @@
   function cleanup() {
     overlay.remove();
     window.removeEventListener("keydown", onKey, true);
-    window.__boxLongShotActive = false;
+    window.__boxLongShotCancel = null;
   }
-  function onKey(e) { if (e.key === "Escape" && !busy) cleanup(); }
+  function cancel() { if (!busy) cleanup(); }
+  function onKey(e) { if (e.key === "Escape") cancel(); }
+  window.__boxLongShotCancel = cancel;
   window.addEventListener("keydown", onKey, true);
 
   overlay.addEventListener("mousemove", (e) => {
